@@ -22,11 +22,12 @@ A classic brick-breaking arcade game built with Python and Turtle Graphics. Brea
 1. Clone or download this repository
 2. Install dependencies:
 ```bash
-pip install Pillow
+pip install -r requirements.txt
 ```
 
 3. Run the game:
 ```bash
+cd src
 python3 breakout.py
 ```
 
@@ -47,15 +48,17 @@ python3 breakout.py
 ## Project Structure
 
 ```
-breakout.py       - Main game logic
-ball.py          - Ball class
-paddle.py        - Paddle class
-brick.py         - Brick class
-space_background.gif  - Background image
+src/
+  - breakout.py       (Main game logic)
+  - ball.py          (Ball class)
+  - paddle.py        (Paddle class)
+  - brick.py         (Brick class)
+assets/
+  - space_background.gif  (Background image)
+README.md
+requirements.txt
+.gitignore
 ```
 
 Enjoy the game!
-=======
-# Breakout-Game
-A classic brick- breaking arcade game built with Python and Turtle.
 

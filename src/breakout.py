@@ -7,7 +7,7 @@ from brick import Brick
 screen = Screen()
 screen.setup(width=800, height=600)
 screen.title("Breakout Game")
-screen.bgpic("space_background.gif")
+screen.bgpic("../assets/space_background.gif")
 screen.tracer(0)
 screen.getcanvas().configure(relief="flat", bd=0)
 
