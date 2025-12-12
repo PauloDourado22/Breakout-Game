@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Breakout Game
 
 A classic brick-breaking arcade game built with Python and Turtle Graphics. Break all the bricks using a paddle to bounce the ball and win!
@@ -59,4 +58,4 @@ Enjoy the game!
 =======
 # Breakout-Game
 A classic brick- breaking arcade game built with Python and Turtle.
->>>>>>> ba437eb365547a737a0256a0c9e460d7b4bd85df
+
